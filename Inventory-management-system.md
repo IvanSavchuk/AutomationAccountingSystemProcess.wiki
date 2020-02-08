@@ -1,5 +1,5 @@
-_1. https://katanamrp.com/_
-_2. https://booqable.com/_
-_3. https://www.ezofficeinventory.com/_
-_4. https://www.primaseller.com/_
-_5. https://www.retailops.com/_
+[katanamrp](https://katanamrp.com/)
+[booqable](https://booqable.com/)
+[ezofficeinventory](https://www.ezofficeinventory.com/)
+[primaseller](https://www.primaseller.com/)
+[retailops](https://www.retailops.com/)
